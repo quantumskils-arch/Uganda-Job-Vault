@@ -1,5 +1,5 @@
 import { Page } from '../App';
-import { ArrowRight, Download, Users, Star, BookOpen, Zap, FileText, ChevronDown } from 'lucide-react';
+import { ArrowRight, Download, Users, Star, BookOpen, Zap, FileText, ChevronDown, Phone } from 'lucide-react';
 import { useState } from 'react';
 import { PRODUCTS, SELAR_STORE } from '../data/products';
 import ProductCard from '../components/ProductCard';
@@ -41,7 +41,7 @@ export default function Landing({ navigate }: LandingProps) {
         <div className="relative max-w-6xl mx-auto px-4 py-20 text-center">
           <div className="inline-flex items-center gap-2 border border-[#F5C518]/30 bg-[#F5C518]/5 rounded-full px-4 py-1.5 text-sm text-[#F5C518] mb-8">
             <span className="w-2 h-2 bg-[#F5C518] rounded-full animate-pulse" />
-            Uganda Career Prep Platform
+            Trusted by Ugandan Job Seekers
           </div>
 
           <h1 className="font-display font-black text-5xl md:text-7xl leading-[0.95] tracking-tight mb-6">
@@ -65,6 +65,14 @@ export default function Landing({ navigate }: LandingProps) {
             >
               Browse Past Papers <ArrowRight size={18} />
             </button>
+            <a
+              href="https://wa.me/256778030847"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold text-base hover:bg-[#20BD5E] transition-all hover:scale-105 flex items-center justify-center gap-2"
+            >
+              <Phone size={18} /> WhatsApp Order
+            </a>
             <div className="border border-white/10 text-white/30 px-8 py-4 rounded-xl font-semibold text-base flex items-center justify-center gap-2 cursor-not-allowed">
               <Zap size={18} className="text-white/20" /> AI CV — Coming Soon
             </div>
@@ -73,8 +81,9 @@ export default function Landing({ navigate }: LandingProps) {
           {/* Stats */}
           <div className="grid grid-cols-2 gap-4 max-w-lg mx-auto">
             {[
-              { val: '20+', label: 'Preparation Guides' },
-              { val: '9+', label: 'Past Paper Sets' },
+              { val: '17', label: 'Prep Guides Available' },
+              { val: 'UGX 8,000', label: 'Starting Price' },
+              { val: 'MoMo', label: 'Instant Payment' },
             ].map((s) => (
               <div key={s.label} className="text-center">
                 <div className="text-2xl font-black text-[#F5C518]">{s.val}</div>
@@ -277,12 +286,22 @@ export default function Landing({ navigate }: LandingProps) {
           <p className="text-white/40 mb-8">
             Pay with MTN MoMo or Airtel Money. Instant download. No account needed.
           </p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
           <button
             onClick={() => window.open(SELAR_STORE, '_blank')}
             className="bg-[#F5C518] text-black px-10 py-4 rounded-xl font-black text-base hover:bg-yellow-400 transition-all hover:scale-105"
           >
             Browse All Products →
           </button>
+          <a
+            href="https://wa.me/256778030847"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-[#25D366] text-white px-10 py-4 rounded-xl font-black text-base hover:bg-[#20BD5E] transition-all hover:scale-105 flex items-center justify-center gap-2"
+          >
+            <Phone size={18} /> Order via WhatsApp
+          </a>
+        </div>
         </div>
       </section>
     </div>
