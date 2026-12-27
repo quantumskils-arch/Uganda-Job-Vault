@@ -114,6 +114,9 @@ export default function ProductDetail() {
                 </h1>
 
                 <p className="text-white/60 leading-relaxed">{product.description}</p>
+                <p className="text-white/35 text-xs leading-relaxed">
+                  All packs contain independent, original practice questions, study guides, and templates created for preparation purposes. We are not affiliated with, endorsed by, or selling official/confidential exams from any government body, NGO, or bank.
+                </p>
 
                 {product.whatsInside && product.whatsInside.length > 0 && (
                   <ul className="flex flex-col gap-2.5">
@@ -150,6 +153,12 @@ export default function ProductDetail() {
                 >
                   {product.free ? <Download size={15} /> : <ExternalLink size={15} />}
                   {product.free ? 'Download Free' : 'Get This on Selar'}
+                </a>
+                <a
+                  href={`mailto:keys@opportunityradar.africa?subject=${encodeURIComponent(`Question about ${product.title}`)}`}
+                  className="flex items-center justify-center border border-white/15 text-white/70 px-6 py-3 rounded-xl text-sm font-semibold hover:bg-white/5 transition-colors"
+                >
+                  Email Support
                 </a>
               </div>
             </div>

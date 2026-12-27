@@ -23,8 +23,8 @@ function esc(s) {
 
 const PAGES = {
   '/': {
-    title: 'Uganda Job Vault — Past Papers, CV Templates & AI CV Generator',
-    desc: "Uganda's #1 career prep platform. URA aptitude tests, NGO CV formats, government interview guides. Pay with MTN MoMo. Instant download.",
+    title: 'Uganda Job Vault — Practice Packs, CV Templates & Interview Guides',
+    desc: 'Independent Uganda career preparation with original practice tests, NGO CV formats and public-sector interview guides. Pay with MTN MoMo. Instant download.',
   },
   '/tools': {
     title: 'Free Tools & Resources for Ugandan Job Seekers | UgandaJobVault',
@@ -32,7 +32,7 @@ const PAGES = {
   },
   '/about': {
     title: 'About Uganda Job Vault | Career Prep for Ugandan Job Seekers',
-    desc: 'Uganda Job Vault provides affordable career preparation resources — past papers, CV templates, interview guides, and aptitude test packs for the Uganda job market.',
+    desc: 'Uganda Job Vault provides affordable independent career preparation resources — original practice tests, CV templates, interview guides and aptitude test packs for the Uganda job market.',
   },
   '/contact': {
     title: 'Contact Uganda Job Vault | Get in Touch',

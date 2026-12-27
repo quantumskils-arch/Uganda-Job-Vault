@@ -1,6 +1,6 @@
 ---
 coverTitle: REASONING DRILLS|MASTERY PACK
-subtitle: 90 real-style practice questions with full worked answers — numerical, verbal, logical, and situational judgement. The one pack that prepares you for any Uganda aptitude test.
+subtitle: 90 original practice questions with full worked answers — numerical, verbal, logical, and situational judgement. Independent preparation for Uganda aptitude tests.
 edition: 2026 EDITION
 ---
 
@@ -8,7 +8,7 @@ edition: 2026 EDITION
 
 Almost every aptitude test in Uganda — PSC, URA, Bank of Uganda, Stanbic, DFCU, NSSF, and most government and parastatal recruitment — tests the same four reasoning skills: **numerical, verbal, logical, and situational judgement.** Master these four, and you are ready for almost any test you sit.
 
-This pack has **90 real-style practice questions** with a **full worked answer for every single one** — not just the letter, but *why*. The explanation is where the learning happens. Do not skip it, even on questions you get right.
+This pack has **90 original practice questions** with a **full worked answer for every single one** — not just the letter, but *why*. The explanation is where the learning happens. Do not skip it, even on questions you get right.
 
 ::: tip The smart way to drill
 Do one section at a time, under a loose timer (about 60–75 seconds per question). Mark your answer before you look at the solution. When you get one wrong, read the worked answer twice and write down the *method*, not just the right letter. Method is what transfers to the real test.

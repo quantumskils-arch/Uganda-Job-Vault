@@ -12,7 +12,7 @@ export default function Nav({ page, navigate }: NavProps) {
   const [open, setOpen] = useState(false);
 
   const links: { label: string; page: Page; icon: JSX.Element }[] = [
-    { label: 'Past Papers', page: 'papers', icon: <BookOpen size={15} /> },
+    { label: 'Practice Packs', page: 'papers', icon: <BookOpen size={15} /> },
     { label: 'CV Templates', page: 'cv-templates', icon: <FileText size={15} /> },
     { label: 'PAYE Calculator', page: 'uganda-paye-calculator', icon: <Calculator size={15} /> },
     { label: 'Tools', page: 'tools', icon: <Wrench size={15} /> },

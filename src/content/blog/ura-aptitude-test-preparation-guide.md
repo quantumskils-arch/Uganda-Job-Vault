@@ -116,4 +116,4 @@ If you pass the aptitude test, you proceed to:
 
 ---
 
-*Want practice materials? Check our [Past Papers](/papers) page for URA test guides and study resources.*
+*Want practice materials? Check our [Practice Packs](/papers) page for independent public-sector test guides and study resources.*

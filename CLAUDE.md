@@ -37,9 +37,9 @@ Every title, description, and `whatsInside` bullet follows:
 **[Quantity] + [named specifics] + [completeness signal] + [proof hook]**
 
 Real example — URA Aptitude Pack:
-- Title: `URA Aptitude Test — Past Questions & Answers (2026)` — named org + product type + year
-- Description: `200+ real-style URA aptitude questions with full answers. Numerical Reasoning, Verbal Reasoning, Situational Judgement, Logical Reasoning + tips from candidates who passed.` — quantity → section names → social proof
-- Bullets: lead with the number (`200+ real-style aptitude questions`), name sections explicitly, end with a trust closer (`Tips from candidates who passed`)
+- Title: `Uganda Public-Sector Aptitude Practice — 200+ Questions (2026)` — sector + product type + year
+- Description: `200+ original, modeled public-sector aptitude questions with full answers. Numerical Reasoning, Verbal Reasoning, Situational Judgement and Logical Reasoning.` — quantity → section names → clear framing
+- Bullets: lead with the number (`200+ original practice questions`), name sections explicitly, and keep institution claims clearly labeled independent
 
 Bundles add a savings line as the last bullet: `Save UGX 9,000 vs buying separately`.
 

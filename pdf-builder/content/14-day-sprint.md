@@ -6,7 +6,7 @@ edition: BUNDLE BONUS · 2026 EDITION
 
 # Start Here — Read This First
 
-You already have the two most important things: the **PSC Graduate Recruitment Aptitude Pack** and the **URA Aptitude Past Questions**. That is the *what*. This Sprint is the *how* — the order to study them in, what to do each day, and exactly how to behave on exam morning so your preparation actually shows up when it counts.
+You already have the two most important study resources: the **Uganda Public-Service Graduate Aptitude Practice Pack** and the **Public-Sector Aptitude Practice Pack**. This Sprint is the *how* — the order to study them in, what to do each day, and exactly how to prepare for exam morning.
 
 Most candidates fail aptitude tests not because they are not smart enough, but because they walk in unprepared, anxious, and out of time. They never made a plan. You are not going to be one of them.
 
@@ -132,4 +132,4 @@ Walk in calm. Work the plan. **Get it. Read it. Pass it.**
 
 ---
 
-*This Sprint is a bonus companion to the PSC Graduate Recruitment Aptitude Pack and the URA Aptitude Past Questions, available from Uganda Job Vault. Share it with a friend who is also preparing.*
+*This Sprint is a bonus companion to the Uganda public-service and public-sector aptitude practice packs, available from Uganda Job Vault. Share it with a friend who is also preparing.*

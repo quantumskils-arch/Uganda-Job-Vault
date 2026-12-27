@@ -91,4 +91,4 @@ NGO interviews in Uganda typically include:
 
 ---
 
-*Browse our [Past Papers and Guides](/papers) for NGO interview preparation materials.*
+*Browse our [Practice Packs and Guides](/papers) for independent NGO interview preparation materials.*

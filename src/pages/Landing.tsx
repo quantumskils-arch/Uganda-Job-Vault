@@ -1,5 +1,5 @@
 import { Page } from '../App';
-import { ArrowRight, Download, Users, Star, BookOpen, Zap, FileText, ChevronDown, Phone } from 'lucide-react';
+import { ArrowRight, Download, Users, Star, BookOpen, Zap, FileText, ChevronDown, Mail } from 'lucide-react';
 import { useState } from 'react';
 import { PRODUCTS, SELAR_STORE } from '../data/products';
 import ProductCard from '../components/ProductCard';
@@ -53,7 +53,7 @@ export default function Landing({ navigate }: LandingProps) {
           </h1>
 
           <p className="text-white/50 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
-            Real past papers. NGO-optimised CVs. AI-generated cover letters.
+            Original practice tests. NGO-optimised CVs. Job application templates.
             <br className="hidden md:block" />
             Everything Ugandan job seekers need — in one place.
           </p>
@@ -63,15 +63,15 @@ export default function Landing({ navigate }: LandingProps) {
               onClick={() => navigate('papers')}
               className="bg-[#F5C518] text-black px-8 py-4 rounded-xl font-bold text-base hover:bg-yellow-400 transition-all hover:scale-105 flex items-center justify-center gap-2"
             >
-              Browse Past Papers <ArrowRight size={18} />
+              Browse Practice Packs <ArrowRight size={18} />
             </button>
             <a
-              href="https://wa.me/256778030847"
+              href="mailto:keys@opportunityradar.africa"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold text-base hover:bg-[#20BD5E] transition-all hover:scale-105 flex items-center justify-center gap-2"
+              className="border border-white/20 text-white px-8 py-4 rounded-xl font-bold text-base hover:bg-white/5 transition-all hover:scale-105 flex items-center justify-center gap-2"
             >
-              <Phone size={18} /> WhatsApp Order
+              <Mail size={18} /> Email Support
             </a>
             <div className="border border-white/10 text-white/30 px-8 py-4 rounded-xl font-semibold text-base flex items-center justify-center gap-2 cursor-not-allowed">
               <Zap size={18} className="text-white/20" /> AI CV — Coming Soon
@@ -107,7 +107,7 @@ export default function Landing({ navigate }: LandingProps) {
               Uganda Job Application Checklist
             </h2>
             <p className="text-black/70 text-sm leading-relaxed">
-              The 7-point checklist used by candidates who actually get called back.
+              A 7-point application checklist for NGO, government, and private-sector roles.
               NGO, government, and private sector editions included.
             </p>
           </div>
@@ -144,7 +144,7 @@ export default function Landing({ navigate }: LandingProps) {
           The Smart Funnel to Your Dream Job
         </h2>
         <p className="text-white/40 text-center mb-14 max-w-xl mx-auto">
-          We've reverse-engineered what Ugandan employers actually want. Follow the steps.
+          Use structured preparation for common Ugandan recruitment formats. Follow the steps.
         </p>
 
         <div className="grid md:grid-cols-3 gap-6">
@@ -152,8 +152,8 @@ export default function Landing({ navigate }: LandingProps) {
             {
               step: '01',
               icon: <BookOpen size={24} />,
-              title: 'Practice with Real Papers',
-              desc: 'URA, UNRA, Public Service Commission — download actual past aptitude tests and ace them.',
+              title: 'Practice with Original Tests',
+              desc: 'Public-sector and banking-sector guides with modeled aptitude questions and worked answers.',
               cta: 'Browse Papers',
               page: 'papers' as Page,
             },
@@ -242,14 +242,14 @@ export default function Landing({ navigate }: LandingProps) {
         </h2>
         <p className="text-white/60 text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
           Uganda Job Vault just launched. Early buyers get 50% off all products — and when you land that job,
-          we'll feature your success story right here. Real results. Real Ugandans.
+          we'll feature a verified customer story here, with the customer's approval.
         </p>
         <div className="grid md:grid-cols-3 gap-6 mb-12">
           {[
             {
               icon: '🎯',
               title: 'Targeted Content',
-              desc: 'Every guide is built specifically for URA, PSC, UNRA, Stanbic, KCCA — not generic advice.',
+              desc: 'Sector-specific guides for public service, engineering, procurement, banking and local government.',
             },
             {
               icon: '⚡',
@@ -259,7 +259,7 @@ export default function Landing({ navigate }: LandingProps) {
             {
               icon: '🇺🇬',
               title: 'Built for Uganda',
-              desc: 'Created by someone who studied every past paper so you don\'t have to. Local context, real results.',
+              desc: 'Independent, practical preparation resources designed around common Ugandan recruitment formats.',
             },
           ].map((card) => (
             <div
@@ -294,12 +294,12 @@ export default function Landing({ navigate }: LandingProps) {
             Browse All Products →
           </button>
           <a
-            href="https://wa.me/256778030847"
+            href="mailto:keys@opportunityradar.africa"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-[#25D366] text-white px-10 py-4 rounded-xl font-black text-base hover:bg-[#20BD5E] transition-all hover:scale-105 flex items-center justify-center gap-2"
+            className="border border-white/20 text-white px-10 py-4 rounded-xl font-black text-base hover:bg-white/5 transition-all hover:scale-105 flex items-center justify-center gap-2"
           >
-            <Phone size={18} /> Order via WhatsApp
+            <Mail size={18} /> Email Support
           </a>
         </div>
         </div>

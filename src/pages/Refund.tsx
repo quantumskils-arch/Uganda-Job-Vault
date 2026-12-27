@@ -8,7 +8,7 @@ export default function Refund() {
       </div>
       <section className="mb-8">
         <h2 className="text-lg font-semibold mb-3">Digital Products</h2>
-        <p className="text-white/50 text-sm leading-relaxed">All products sold on Uganda Job Vault — including past papers, CV templates, interview guides, and AI-generated CVs — are digital downloads or instant-access content.</p>
+        <p className="text-white/50 text-sm leading-relaxed">All products sold on Uganda Job Vault — including practice packs, CV templates, interview guides and AI-generated CVs — are digital downloads or instant-access content.</p>
         <ul className="mt-3 space-y-2 text-white/50 text-sm">
           <li className="flex gap-2"><span className="text-[#F5C518]">—</span>All sales are final once the product is downloaded, accessed, or delivered.</li>
           <li className="flex gap-2"><span className="text-[#F5C518]">—</span>No refunds if you changed your mind, bought the wrong product, or did not find the content useful.</li>
@@ -17,11 +17,11 @@ export default function Refund() {
       </section>
       <section className="mb-8">
         <h2 className="text-lg font-semibold mb-3">How to Request a Refund</h2>
-        <p className="text-white/50 text-sm leading-relaxed">Email <a href="mailto:keys@opportunityradar.africa" className="text-[#25D366] underline">keys@opportunityradar.africa</a> with your order reference and a brief explanation. We respond within 3 business days. Refunds are processed to the original payment method within 7 business days of approval.</p>
+        <p className="text-white/50 text-sm leading-relaxed">Email <a href="mailto:keys@opportunityradar.africa" className="text-[#F5C518] underline">keys@opportunityradar.africa</a> with your order reference and a brief explanation. We respond within 3 business days. Refunds are processed to the original payment method within 7 business days of approval.</p>
       </section>
       <section className="mb-8">
         <h2 className="text-lg font-semibold mb-3">Contact</h2>
-        <p className="text-white/50 text-sm leading-relaxed">MARISEN PAGES (Lumendigital)<br />Kampala, Uganda<br /><a href="mailto:keys@opportunityradar.africa" className="text-[#25D366] underline">keys@opportunityradar.africa</a></p>
+        <p className="text-white/50 text-sm leading-relaxed">MARISEN PAGES (Lumendigital)<br />Kampala, Uganda<br /><a href="mailto:keys@opportunityradar.africa" className="text-[#F5C518] underline">keys@opportunityradar.africa</a></p>
       </section>
       <a href="/" className="inline-block mt-8 text-white/40 hover:text-white text-sm transition-colors">{'\u2190'} Back to Uganda Job Vault</a>
     </div>

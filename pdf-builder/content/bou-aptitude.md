@@ -1,6 +1,6 @@
 ---
 coverTitle: BANK OF UGANDA|APTITUDE TEST PACK
-subtitle: 80 real-style practice questions with full worked answers — finance-focused numerical, verbal, banking & economics knowledge, and situational judgement. Built for BOU recruitment.
+subtitle: 80 original practice questions with full worked answers — finance-focused numerical, verbal, banking & economics knowledge, and situational judgement. Independent preparation for central-banking recruitment.
 edition: 2026 EDITION
 ---
 
@@ -8,7 +8,7 @@ edition: 2026 EDITION
 
 Bank of Uganda runs one of the most competitive recruitment processes in the country. Most technical and graduate positions require candidates to sit a written aptitude and knowledge assessment before the interview stage — covering **numerical reasoning, verbal ability, and subject-specific content** relevant to finance, economics, and banking.
 
-This pack is built specifically for that test. It has **80 real-style practice questions** across the four areas BOU assesses, with a **full worked answer for every question**. The numerical questions are finance-flavoured. The knowledge section covers the central-banking and economics fundamentals BOU expects its candidates to know.
+This independent pack has **80 original practice questions** across four common recruitment areas, with a **full worked answer for every question**. The numerical questions are finance-flavoured. The knowledge section covers central-banking and economics fundamentals for study purposes only.
 
 ::: tip How to prepare for BOU
 Do the reasoning sections under a timer (about 60–75 seconds per question). For the Banking & Economics Knowledge section, read every explanation carefully — these are the facts a BOU panel expects you to know in the interview too, so this section does double duty. Drill your weakest area twice.

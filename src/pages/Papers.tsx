@@ -24,10 +24,10 @@ export default function Papers() {
     <div className="pt-24 pb-20 max-w-6xl mx-auto px-4">
       <div className="mb-10">
         <h1 className="font-display font-black text-4xl md:text-5xl mb-3">
-          Past Papers & <span className="text-[#F5C518]">Career Guides</span>
+          Practice Packs & <span className="text-[#F5C518]">Career Guides</span>
         </h1>
         <p className="text-white/50 max-w-xl">
-          Real aptitude tests, interview guides, and CV templates — all built for Ugandan job seekers.
+          Original practice tests, interview guides, and CV templates — all built for Ugandan job seekers.
           Pay with MTN MoMo or Airtel Money.
         </p>
       </div>
@@ -38,7 +38,7 @@ export default function Papers() {
           <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-white/30" />
           <input
             type="text"
-            placeholder="Search URA, UNRA, NGO, banking..."
+            placeholder="Search public sector, NGO, banking..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             className="w-full pl-9 pr-4 py-3 bg-white/5 border border-white/10 rounded-xl text-sm text-white placeholder-white/30 focus:outline-none focus:border-[#F5C518]/50"
