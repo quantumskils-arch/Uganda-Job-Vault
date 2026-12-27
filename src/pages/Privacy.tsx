@@ -26,7 +26,7 @@ export default function Privacy() {
       </section>
       <section className="mb-8">
         <h2 className="text-lg font-semibold mb-3">Contact</h2>
-        <p className="text-white/50 text-sm leading-relaxed">MARISEN PAGES (Lumendigital)<br />Kampala, Uganda<br /><a href="mailto:keys@opportunityradar.africa" className="text-[#25D366] underline">keys@opportunityradar.africa</a></p>
+        <p className="text-white/50 text-sm leading-relaxed">MARISEN PAGES (Lumendigital)<br />Kampala, Uganda<br /><a href="mailto:keys@opportunityradar.africa" className="text-[#F5C518] underline">keys@opportunityradar.africa</a></p>
       </section>
       <a href="/" className="inline-block mt-8 text-white/40 hover:text-white text-sm transition-colors">{'\u2190'} Back to Uganda Job Vault</a>
     </div>

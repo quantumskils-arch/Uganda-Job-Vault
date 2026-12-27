@@ -7,7 +7,10 @@ export default function Terms() {
       <section className="mb-8">
         <h2 className="text-lg font-semibold mb-3">The Service</h2>
         <p className="text-white/50 text-sm leading-relaxed">
-          Uganda Job Vault provides digital career preparation resources — including past papers, CV templates, interview guides, aptitude test packs, and related materials. All products are digital downloads sold via Selar (selar.com).
+          Uganda Job Vault provides digital career preparation resources — including original practice tests, CV templates, interview guides, aptitude test packs and related materials. All products are digital downloads sold via Selar (selar.com).
+        </p>
+        <p className="text-white/50 text-sm leading-relaxed mt-3">
+          All packs contain independent, original practice questions, study guides, and templates created for preparation purposes. We are not affiliated with, endorsed by, or selling official/confidential exams from any government body, NGO, or bank.
         </p>
         <p className="text-white/50 text-sm leading-relaxed mt-3">
           Uganda Job Vault is operated by <strong className="text-white">MARISEN PAGES</strong> (trading as Lumendigital), registered in Uganda.

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ExternalLink, Download, Check, BookOpen, FileText, Users, Package, Phone } from 'lucide-react';
+import { ExternalLink, Download, Check, BookOpen, FileText, Users, Package, Mail } from 'lucide-react';
 import { Product } from '../data/products';
 
 const CATEGORY_STYLE: Record<string, { gradient: string; icon: React.ReactNode }> = {
@@ -102,14 +102,15 @@ export default function ProductCard({ product: p }: { product: Product }) {
           </a>
         </div>
 
-        {/* WhatsApp Order Button */}
+        {/* Human support fallback */}
         <a
-          href={`https://wa.me/256778030847?text=Hi%2C%20I%20want%20to%20order%20${encodeURIComponent(p.title)}%20-%20${p.price}`}
+          href={`mailto:keys@opportunityradar.africa?subject=${encodeURIComponent(`Question about ${p.title}`)}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full flex items-center justify-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-lg bg-[#25D366] text-black hover:bg-[#20BD5E] transition-all duration-150"
+          onClick={(e) => e.stopPropagation()}
+          className="w-full flex items-center justify-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-lg border border-white/10 text-white/60 hover:bg-white/5 transition-all duration-150"
         >
-          <Phone size={11} /> Order via WhatsApp
+          <Mail size={11} /> Email Support
         </a>
       </div>
     </Link>

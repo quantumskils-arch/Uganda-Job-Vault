@@ -4,11 +4,11 @@ export default function About() {
       <h1 className="text-2xl font-bold mb-6">About Uganda Job Vault</h1>
 
       <p className="text-white/50 text-sm leading-relaxed mb-6">
-        Uganda Job Vault is a career preparation platform built specifically for Ugandan job seekers. We provide affordable, high-quality digital resources — past papers, CV templates, interview guides, aptitude test packs, and sector-specific study materials — designed to help you prepare for competitive government, NGO, and private-sector recruitment processes.
+        Uganda Job Vault is a career preparation platform built for Ugandan job seekers. We provide affordable digital resources — original practice tests, CV templates, interview guides, aptitude test packs and sector-specific study materials — designed to help you prepare for competitive government, NGO and private-sector recruitment processes.
       </p>
 
       <p className="text-white/50 text-sm leading-relaxed mb-6">
-        Every resource on this platform is created with the Uganda job market in mind. Our aptitude packs mirror real PSC, URA, and Bank of Uganda test formats. Our interview guides cover actual questions asked by real panels. Our CV templates follow the format Ugandan recruiters expect.
+        Every resource on this platform is created with the Uganda job market in mind. Our aptitude packs contain original practice questions modeled on common PSC, URA, and banking test formats. Our interview guides contain independent sample questions and model answers, not confidential or official panel questions.
       </p>
 
       <p className="text-white/50 text-sm leading-relaxed mb-6">
